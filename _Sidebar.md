@@ -4,4 +4,4 @@
 ### Setup
 * [Bridge setup](https://github.com/tulir/mautrix-signal/wiki/Bridge-setup)
 * [Bridge setup with Docker](https://github.com/tulir/mautrix-signal/wiki/Bridge-setup-with-Docker)
-* [End-to-bridge encryption](https://github.com/tulir/mautrix-signal/wiki/End‐to‐bridge-encryption) (in Telegram bridge wiki)
+* [End-to-bridge encryption](https://github.com/tulir/mautrix-telegram/wiki/End‐to‐bridge-encryption) (in Telegram bridge wiki)
