@@ -34,7 +34,7 @@
 3. Run `docker-compose up mautrix-signal` to make the bridge generate a config file for you.
 4. Update the config to your liking.
    * As usual, you'll at least need to change the homeserver settings and add yourself to the permissions section.
-   * Additionally, you need to update the paths in the `signal` section:
+   * Additionally, you need to update the paths in the `signal` section. Assuming you're using the `dock.mau.dev` image for signald:
      * `socket_path` is `/signald/signald.sock`
      * `outgoing_attachment_dir` should be `/signald/attachments` (if you can figure out how, you could even use a shared tmpfs for that directory to avoid unencrypted files being temporarily stored on disk)
      * `avatar_dir` is `/signald/avatars`
