@@ -12,7 +12,7 @@
    * If you want the master branch instead of a release, use `pip install --upgrade https://github.com/tulir/mautrix-signal/tarball/master#egg=mautrix-signal[all]`.
    * `[all]` at the end will install all optional dependencies. You can also specify only some optional dependencies (comma-separated), like `[metrics,qrcode]`. See [optional-requirements.txt](https://github.com/tulir/mautrix-signal/blob/master/optional-requirements.txt) for existing optional dependencies. 
 3. Copy `example-config.yaml` to `config.yaml`.
-4. Update the config to your liking. You'll at least need to change the homeserver settings. You also need to add your homeserver in the permissions section and the auth server.
+4. Update the config to your liking. You'll at least need to change the homeserver settings and add yourself to the permissions section.
 5. Generate the appservice registration with `python -m mautrix_signal -g`.
    You can use the `-c` and `-r` flags to change the location of the config and registration files.
    They default to `config.yaml` and `registration.yaml` respectively.
