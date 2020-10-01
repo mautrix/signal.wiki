@@ -32,7 +32,12 @@
    ```
 2. Run `docker-compose up -d signald` to start signald and make sure it doesn't crash.
 3. Run `docker-compose up mautrix-signal` to make the bridge generate a config file for you.
-4. Update the config to your liking. You'll at least need to change the homeserver settings and add yourself to the permissions section.
+4. Update the config to your liking.
+   * As usual, you'll at least need to change the homeserver settings and add yourself to the permissions section.
+   * Additionally, you need to update the paths in the `signal` section:
+     * `socket_path` is `/signald/signald.sock`
+     * `outgoing_attachment_dir` should be `/signald/attachments` (if you can figure out how, you could even use a shared tmpfs for that directory to avoid unencrypted files being temporarily stored on disk)
+     * `avatar_dir` is `/signald/avatars`
 5. Generate the appservice registration by running the container again, same command as above.
 6. Add the path to the registration file to your Synapse's `homeserver.yaml` under the `app_service_config_files` section:
 `app_service_config_files: ["/path/to/your/mautrix-signal/bridge/registration.yaml"]`
