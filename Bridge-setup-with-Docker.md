@@ -29,11 +29,21 @@
        restart: unless-stopped
        volumes: 
        - ./signald:/signald
+     db:
+       image: postgresql:13-alpine
+       restart: unless-stopped
+       environment:
+         POSTGRES_USER: mautrixsignal
+         POSTGRES_DATABASE: mautrixsignal
+         POSTGRES_PASSWORD: foobar
+       volumes:
+       - ./db:/var/lib/postgresql/data
    ```
 2. Run `docker-compose up -d signald` to start signald and make sure it doesn't crash.
 3. Run `docker-compose up mautrix-signal` to make the bridge generate a config file for you.
 4. Update the config to your liking.
    * As usual, you'll at least need to change the homeserver settings and add yourself to the permissions section.
+   * Only postgres is supported as the bridge database, so configure that too. If you use the docker-compose example above directly, use `postgres://mautrixsignal:foobar@db/mautrixsignal` as the database URI (but **change the password to something else than `foobar`**).
    * Additionally, you need to update the paths in the `signal` section. Assuming you're using the `dock.mau.dev` image for signald:
      * `socket_path` is `/signald/signald.sock`
      * `outgoing_attachment_dir` should be `/signald/attachments` (if you can figure out how, you could even use a shared tmpfs for that directory to avoid unencrypted files being temporarily stored on disk)
