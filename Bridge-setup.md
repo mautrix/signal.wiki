@@ -1,6 +1,7 @@
 ## Requirements
 * Python 3.7 or higher with `pip` and `virtualenv`
 * A Matrix homeserver that supports application services (e.g. [Synapse](https://github.com/matrix-org/synapse))
+* A PostgreSQL server (which you should already have for Synapse)
 * An instance of [signald](https://gitlab.com/thefinn93/signald)
 
 ## Production setup
