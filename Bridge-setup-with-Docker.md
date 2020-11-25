@@ -4,7 +4,7 @@
 * A Matrix homeserver that supports application services (e.g. [Synapse](https://github.com/matrix-org/synapse))
 
 ## Notes
-* These instructions use the `dock.mau.dev/maunium/signald` image instead of `docker.io/finn/signald` for signald, as the former has a more recent version of Java and a sane default data directory.
+* ~~These instructions use the `dock.mau.dev/maunium/signald` image instead of `docker.io/finn/signald` for signald, as the former has a more recent version of Java and a sane default data directory.~~ The upstream image has been updated to match the maunium image.
 * By default, the bridge runs as root. You can run it as a different user, but make sure you `chown` all the files and make signald run as the same user.
 
 ## Setup
@@ -25,12 +25,12 @@
        - signald
      signald:
        container_name: signald
-       image: dock.mau.dev/maunium/signald
+       image: docker.io/finn/signald
        restart: unless-stopped
        volumes: 
        - ./signald:/signald
      db:
-       image: postgresql:13-alpine
+       image: postgres:13-alpine
        restart: unless-stopped
        environment:
          POSTGRES_USER: mautrixsignal
