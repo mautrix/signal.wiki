@@ -10,8 +10,7 @@
    1. Create with `virtualenv -p /usr/bin/python3 .`
    2. Activate with `source ./bin/activate`
 2. <del>Install the bridge with `pip install --upgrade mautrix-signal[all]`</del> (there are no releases yet)
-   * If you want the master branch instead of a release, use `pip install --upgrade 'git+https://github.com/tulir/mautrix-signal.git#egg=mautrix-signal[all]'
-Collecting mautrix-signal[all]`.
+   * If you want the master branch instead of a release, use `pip install --upgrade 'git+https://github.com/tulir/mautrix-signal.git#egg=mautrix-signal[all]'`.
    * `[all]` at the end will install all optional dependencies. You can also specify only some optional dependencies (comma-separated), like `[metrics,qrcode]`. See [optional-requirements.txt](https://github.com/tulir/mautrix-signal/blob/master/optional-requirements.txt) for existing optional dependencies. 
 3. Copy `example-config.yaml` to `config.yaml`.
 4. Update the config to your liking. You'll at least need to change the homeserver settings and add yourself to the permissions section.
