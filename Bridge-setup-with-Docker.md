@@ -20,7 +20,7 @@
        restart: unless-stopped
        volumes:
        - ./bridge:/data
-       - ./signald:/var/run/signald
+       - ./signald:/signald
        depends_on:
        - signald
      signald:
