@@ -44,7 +44,7 @@
 4. Update the config to your liking.
    * As usual, you'll at least need to change the homeserver settings and add yourself to the permissions section.
    * Only postgres is supported as the bridge database, so configure that too. If you use the docker-compose example above directly, use `postgres://mautrixsignal:foobar@db/mautrixsignal` as the database URI (but **change the password to something else than `foobar`**).
-   * Additionally, you need to update the paths in the `signal` section. Assuming you're using the `dock.mau.dev` image for signald:
+   * Additionally, you need to update the paths in the `signal` section:
      * `socket_path` is `/signald/signald.sock`
      * `outgoing_attachment_dir` should be `/signald/attachments` (if you can figure out how, you could even use a shared tmpfs for that directory to avoid unencrypted files being temporarily stored on disk)
      * `avatar_dir` is `/signald/avatars`
