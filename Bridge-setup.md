@@ -2,7 +2,7 @@
 * Python 3.7 or higher with `pip` and `virtualenv`
 * A Matrix homeserver that supports application services (e.g. [Synapse](https://github.com/matrix-org/synapse))
 * A PostgreSQL server (which you should already have for Synapse)
-* An instance of [signald](https://gitlab.com/signald/signald) (Existing users: please note signald has introduced caused *breaking changes* by moving the repo and renaming the master branch! If you've setup signald in the past, you may have to manually fix your environment.)
+* An instance of [signald](https://gitlab.com/signald/signald) (Existing users: please note signald has caused *breaking changes* by moving the repo and renaming the master branch! If you've setup signald in the past, you may have to manually fix your environment.)
 
 ## Production setup
 0. Create a directory for the bridge.
