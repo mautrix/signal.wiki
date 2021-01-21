@@ -6,16 +6,17 @@
    1. `register +1234567890` to register the bot as the primary Signal device (where `+1234567890` is your phone number)
    2. Input the verification code sent to your phone.
       1. If there are problems type, `cancel` to abort the verification and it will exit verification mode.
-   3. `raw --user refresh_account {}`
-   4. `raw --user sync_groups {}`
-   5. `raw list_accounts {}` to show your account and UUID.
-   6. `raw --user list_groups {}` to list the groups you are a member of and their group IDs.
-   7. If your UUID appears in the `pending` list, you will need to accept the invite.
+   3. `raw set_profile { "account": "+1234567890", "name": "Your Name", "version": "v1" }`
+   4. `raw --user refresh_account {}`
+   5. `raw --user sync_groups {}`
+   6. `raw list_accounts {}` to show your account and UUID.
+   7. `raw --user list_groups {}` to list the groups you are a member of and their group IDs.
+   8. If your UUID appears in the `pending` list, you will need to accept the invite.
       1. `raw accept_invitation { "account": "+1234567890", "groupID": "abc123deadbeefcafebabeface=" }` 
-      1. Repeat for each group
-   8. Restart `signald`.
-   9. Restart `mautrix-signal`.
-   10. You should now receive room invites for each of the groups you joined.
+      2. Repeat for each group
+   9. Restart `signald`.
+   10. Restart `mautrix-signal`.
+   11. You should now receive Matrix room invites for each of the Signal groups you joined.
 
 Signal users show as phone numbers in the rooms.  You can "fix" this by performing:
 1. Visit the profile of the phone number user.
