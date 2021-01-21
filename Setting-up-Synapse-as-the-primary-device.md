@@ -12,7 +12,8 @@
    6. `raw list_accounts {}` to show your account and UUID.
    7. `raw --user list_groups {}` to list the groups you are a member of and their group IDs.
    8. If your UUID appears in the `pending` list, you will need to accept the invite.
-      1. `raw accept_invitation { "account": "+1234567890", "groupID": "abc123deadbeefcafebabeface=" }` 
+      1. `raw accept_invitation { "account": "+1234567890", "groupID": "abc123deadbeefcafebabeface=", "version": "v1 }`
+         You should see a JSON object returned containing the newly updated group status.  If you get an empty response, ensure you've run the `raw set_profile { ... }` command from above.  
       2. Repeat for each group
    9. Restart `signald`.
    10. Restart `mautrix-signal`.
