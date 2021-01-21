@@ -10,7 +10,8 @@
 1. Send `register <phone>` to the bridge bot. The phone should be in international format with no spaces.
 2. Once you get the SMS verification code, send it to the bridge.
 
-Sometimes Signal requires solving a CAPTCHA when registering, but this is currently not supported by the bridge.
+Sometimes Signal requires solving a CAPTCHA when registering, but this is currently not supported by the bridge.  
+Restart signald and mautrix-signal in order to sync all groups and contacts. Signald is not able to refresh them after authentication.
 
 ## Double puppeting
 
