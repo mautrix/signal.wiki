@@ -8,4 +8,3 @@
 
 ### Usage
 * [Authentication](https://github.com/tulir/mautrix-signal/wiki/Authentication)
-* [Setting up Synapse as the primary device](https://github.com/tulir/mautrix-signal/wiki/Setting-up-Synapse-as-the-primary-device)
