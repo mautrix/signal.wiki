@@ -28,12 +28,7 @@ After joining groups or accepting invites manually, you can either wait for a me
 You may want to run `sync --profiles` at some point to sync Signal profile names. In the future, profile names will be updated automatically.
 
 ## Double puppeting
-
-**N.B.** Currently only users on the same homeserver as the bridge can log in with their Matrix account.
-
 You can replace the Matrix puppet of your Signal account with your Matrix account. When you do so, messages that you send from other Signal clients will be sent from your Matrix account instead of the default puppet user.
-
-Also, until [matrix-org/synapse#2954](https://github.com/matrix-org/synapse/issues/2954) is fixed, it is the only way to enable bridging of ephemeral events, such as presence, typing notifications and read receipts.
 
 As with the Signal login, you must do this in a private chat with the bridge bot.
 
