@@ -1,10 +1,3 @@
-## mautrix-signal wiki
-* [Home](https://github.com/tulir/mautrix-signal/wiki)
+# Wiki deprecated
 
-### Setup
-* [Bridge setup](https://github.com/tulir/mautrix-signal/wiki/Bridge-setup)
-* [Bridge setup with Docker](https://github.com/tulir/mautrix-signal/wiki/Bridge-setup-with-Docker)
-* [End-to-bridge encryption](https://github.com/tulir/mautrix-telegram/wiki/End‐to‐bridge-encryption) (in Telegram bridge wiki)
-
-### Usage
-* [Authentication](https://github.com/tulir/mautrix-signal/wiki/Authentication)
+mautrix-signal docs are now on [docs.mau.fi](https://docs.mau.fi/bridges/python/signal/index.html)
